@@ -1,39 +1,72 @@
 {
-  "generated_at": "2026-11-29T13:18:12.234910-04:00",
-  "event_key": "2026-11-29|Anguilla|Anguila 1PM",
+  "generated_at": "2026-11-29T16:12:56.404525-04:00",
+  "event_key": "2026-11-29|La Nacional|Loteria Nacional- Gana Más",
   "date": "2026-11-29",
   "picks": [
     {
-      "lottery": "La Nacional",
-      "draw": "Loteria Nacional- Gana Más",
-      "time_rd": "2026-11-29 14:30",
-      "decision": "❌ NO JUGAR",
+      "lottery": "Anguilla",
+      "draw": "Anguila 6PM",
+      "time_rd": "2026-11-29 18:00",
+      "decision": "🔥 JUGAR AGRESIVO",
       "topq": [
-        "43",
-        "32",
-        "39"
+        "62",
+        "56",
+        "61"
       ],
       "top12": [
-        "43",
-        "32",
-        "39",
-        "21",
-        "10",
-        "40",
-        "90",
-        "20",
-        "95",
-        "13",
-        "29",
-        "41"
+        "62",
+        "56",
+        "61",
+        "26",
+        "01",
+        "33",
+        "87",
+        "58",
+        "08",
+        "46",
+        "54",
+        "55"
       ],
       "pales": [
-        "32-43",
-        "39-43",
-        "21-43"
+        "56-62",
+        "61-62",
+        "26-62"
       ],
       "ok_alert": false,
-      "best_signal": 0.0054074237446739,
+      "best_signal": 0.011727636098844993,
+      "best_a11": 3
+    },
+    {
+      "lottery": "La Nacional",
+      "draw": "Loteria Nacional- Noche",
+      "time_rd": "2026-11-29 18:00",
+      "decision": "❌ NO JUGAR",
+      "topq": [
+        "38",
+        "29",
+        "98"
+      ],
+      "top12": [
+        "38",
+        "29",
+        "98",
+        "11",
+        "70",
+        "28",
+        "76",
+        "53",
+        "95",
+        "87",
+        "07",
+        "66"
+      ],
+      "pales": [
+        "29-38",
+        "38-98",
+        "11-38"
+      ],
+      "ok_alert": false,
+      "best_signal": 0.03511736134281103,
       "best_a11": 3
     }
   ]
