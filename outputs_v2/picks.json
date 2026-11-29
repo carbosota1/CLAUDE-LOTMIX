@@ -1,40 +1,40 @@
 {
-  "generated_at": "2026-11-29T10:33:48.741942-04:00",
-  "event_key": "2026-11-29|Anguilla|Anguila 10AM",
+  "generated_at": "2026-11-29T12:18:30.810088-04:00",
+  "event_key": "2026-11-29|La Primera|Quiniela La Primera",
   "date": "2026-11-29",
   "picks": [
     {
-      "lottery": "La Primera",
-      "draw": "Quiniela La Primera",
-      "time_rd": "2026-11-29 12:00",
-      "decision": "❌ NO JUGAR",
+      "lottery": "La Suerte",
+      "draw": "Quiniela La Suerte",
+      "time_rd": "2026-11-29 12:30",
+      "decision": "⚠️ JUGAR",
       "topq": [
-        "56",
-        "14",
-        "62"
+        "34",
+        "78",
+        "86"
       ],
       "top12": [
-        "56",
-        "14",
-        "62",
-        "54",
-        "18",
-        "13",
+        "34",
+        "78",
+        "86",
+        "65",
+        "49",
+        "27",
+        "35",
+        "60",
+        "30",
+        "07",
         "06",
-        "93",
-        "80",
-        "55",
-        "48",
-        "52"
+        "18"
       ],
       "pales": [
-        "14-56",
-        "56-62",
-        "54-56"
+        "34-78",
+        "34-86",
+        "34-65"
       ],
       "ok_alert": false,
-      "best_signal": 0.008337297796492121,
-      "best_a11": 1
+      "best_signal": 0.013755046943001309,
+      "best_a11": 2
     }
   ]
 }
