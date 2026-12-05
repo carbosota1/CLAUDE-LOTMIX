@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-05T12:43:04.916690-04:00",
-  "event_key": "2026-12-05|La Suerte|Quiniela La Suerte",
+  "generated_at": "2026-12-05T13:18:25.234286-04:00",
+  "event_key": "2026-12-05|Anguilla|Anguila 1PM",
   "date": "2026-12-05",
   "picks": [
     {
-      "lottery": "Anguilla",
-      "draw": "Anguila 1PM",
-      "time_rd": "2026-12-05 13:00",
-      "decision": "⚠️ JUGAR",
+      "lottery": "La Nacional",
+      "draw": "Loteria Nacional- Gana Más",
+      "time_rd": "2026-12-05 14:30",
+      "decision": "❌ NO JUGAR",
       "topq": [
-        "05",
-        "49",
-        "10"
+        "32",
+        "25",
+        "48"
       ],
       "top12": [
-        "05",
-        "49",
-        "10",
-        "61",
-        "76",
-        "60",
-        "54",
-        "00",
-        "92",
-        "42",
+        "32",
+        "25",
+        "48",
+        "86",
+        "14",
+        "88",
+        "41",
+        "20",
+        "36",
+        "13",
         "89",
-        "63"
+        "60"
       ],
       "pales": [
-        "05-49",
-        "05-10",
-        "05-61"
+        "25-32",
+        "32-48",
+        "32-86"
       ],
       "ok_alert": false,
-      "best_signal": 0.014527443769027175,
+      "best_signal": 0.005892868554641657,
       "best_a11": 2
     }
   ]
