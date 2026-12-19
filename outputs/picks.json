@@ -1,73 +1,40 @@
 {
-  "generated_at": "2026-12-19T16:13:54.615487-04:00",
-  "event_key": "2026-12-19|La Nacional|Loteria Nacional- Gana Más",
+  "generated_at": "2026-12-19T18:24:34.817566-04:00",
+  "event_key": "2026-12-19|La Suerte|Quiniela La Suerte 6PM",
   "date": "2026-12-19",
   "picks": [
     {
-      "lottery": "Anguilla",
-      "draw": "Anguila 6PM",
-      "time_rd": "2026-12-19 18:00",
-      "decision": "🔥 JUGAR AGRESIVO",
+      "lottery": "La Primera",
+      "draw": "Quiniela La Primera Noche",
+      "time_rd": "2026-12-19 19:00",
+      "decision": "⚠️ JUGAR",
       "topq": [
-        "62",
-        "93",
-        "67"
-      ],
-      "top12": [
-        "62",
-        "93",
-        "67",
-        "61",
-        "66",
-        "30",
-        "42",
-        "03",
-        "26",
         "36",
-        "06",
-        "87"
-      ],
-      "pales": [
-        "62-93",
-        "62-67",
-        "61-62"
-      ],
-      "ok_alert": false,
-      "best_signal": 0.0210189164461082,
-      "best_a11": 4
-    },
-    {
-      "lottery": "La Suerte",
-      "draw": "Quiniela La Suerte 6PM",
-      "time_rd": "2026-12-19 18:00",
-      "decision": "🔥 JUGAR AGRESIVO",
-      "topq": [
-        "26",
-        "31",
-        "70"
+        "47",
+        "18"
       ],
       "top12": [
-        "26",
-        "31",
-        "70",
-        "13",
-        "73",
-        "71",
-        "92",
-        "19",
-        "35",
-        "52",
-        "00",
-        "66"
+        "36",
+        "47",
+        "18",
+        "64",
+        "69",
+        "86",
+        "39",
+        "24",
+        "65",
+        "16",
+        "14",
+        "19"
       ],
       "pales": [
-        "26-31",
-        "26-70",
-        "13-26"
+        "36-47",
+        "18-36",
+        "36-64"
       ],
       "ok_alert": false,
-      "best_signal": 0.015341057950907634,
-      "best_a11": 3
+      "best_signal": 0.016624139265885456,
+      "best_a11": 2
     }
   ]
 }
