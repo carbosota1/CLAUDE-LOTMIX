@@ -1,39 +1,72 @@
 {
-  "generated_at": "2026-12-19T18:24:34.817566-04:00",
-  "event_key": "2026-12-19|La Suerte|Quiniela La Suerte 6PM",
+  "generated_at": "2026-12-19T19:18:18.058213-04:00",
+  "event_key": "2026-12-19|La Primera|Quiniela La Primera Noche",
   "date": "2026-12-19",
   "picks": [
     {
-      "lottery": "La Primera",
-      "draw": "Quiniela La Primera Noche",
-      "time_rd": "2026-12-19 19:00",
-      "decision": "⚠️ JUGAR",
+      "lottery": "Anguilla",
+      "draw": "Anguila 9PM",
+      "time_rd": "2026-12-19 21:00",
+      "decision": "❌ NO JUGAR",
       "topq": [
-        "36",
-        "47",
-        "18"
+        "83",
+        "12",
+        "30"
       ],
       "top12": [
+        "83",
+        "12",
+        "30",
+        "28",
+        "03",
+        "87",
+        "15",
+        "55",
+        "27",
+        "13",
         "36",
-        "47",
-        "18",
-        "64",
-        "69",
-        "86",
-        "39",
-        "24",
-        "65",
-        "16",
-        "14",
-        "19"
+        "14"
       ],
       "pales": [
-        "36-47",
-        "18-36",
-        "36-64"
+        "12-83",
+        "30-83",
+        "28-83"
       ],
       "ok_alert": false,
-      "best_signal": 0.016624139265885456,
+      "best_signal": 0.010866377759163692,
+      "best_a11": 3
+    },
+    {
+      "lottery": "La Nacional",
+      "draw": "Loteria Nacional- Noche",
+      "time_rd": "2026-12-19 21:00",
+      "decision": "⚠️ JUGAR",
+      "topq": [
+        "53",
+        "01",
+        "24"
+      ],
+      "top12": [
+        "53",
+        "01",
+        "24",
+        "00",
+        "31",
+        "68",
+        "80",
+        "52",
+        "64",
+        "05",
+        "37",
+        "55"
+      ],
+      "pales": [
+        "01-53",
+        "24-53",
+        "00-53"
+      ],
+      "ok_alert": false,
+      "best_signal": 0.016231269658772043,
       "best_a11": 2
     }
   ]
