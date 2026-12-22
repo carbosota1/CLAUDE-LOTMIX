@@ -1,39 +1,39 @@
 {
-  "generated_at": "2026-12-22T16:12:50.746841-04:00",
-  "event_key": "2026-12-22|La Nacional|Loteria Nacional- Gana Más",
+  "generated_at": "2026-12-22T18:36:32.011368-04:00",
+  "event_key": "2026-12-22|La Suerte|Quiniela La Suerte 6PM",
   "date": "2026-12-22",
   "picks": [
     {
-      "lottery": "La Suerte",
-      "draw": "Quiniela La Suerte 6PM",
-      "time_rd": "2026-12-22 18:00",
+      "lottery": "La Primera",
+      "draw": "Quiniela La Primera Noche",
+      "time_rd": "2026-12-22 19:00",
       "decision": "🔥 JUGAR AGRESIVO",
       "topq": [
-        "26",
-        "70",
-        "92"
+        "67",
+        "09",
+        "14"
       ],
       "top12": [
-        "26",
-        "70",
-        "92",
-        "12",
-        "27",
-        "63",
-        "87",
-        "61",
-        "00",
-        "53",
+        "67",
+        "09",
+        "14",
+        "57",
+        "36",
+        "31",
+        "34",
+        "86",
+        "50",
+        "05",
         "51",
-        "20"
+        "69"
       ],
       "pales": [
-        "26-70",
-        "26-92",
-        "12-26"
+        "09-67",
+        "14-67",
+        "57-67"
       ],
       "ok_alert": false,
-      "best_signal": 0.013127345763613671,
+      "best_signal": 0.024123523533667694,
       "best_a11": 3
     }
   ]
