@@ -1,40 +1,73 @@
 {
-  "generated_at": "2026-12-23T13:18:03.856908-04:00",
-  "event_key": "2026-12-23|Anguilla|Anguila 1PM",
+  "generated_at": "2026-12-23T17:25:02.051985-04:00",
+  "event_key": "2026-12-23|La Nacional|Loteria Nacional- Gana Más",
   "date": "2026-12-23",
   "picks": [
     {
-      "lottery": "La Nacional",
-      "draw": "Loteria Nacional- Gana Más",
-      "time_rd": "2026-12-23 14:30",
-      "decision": "❌ NO JUGAR",
+      "lottery": "Anguilla",
+      "draw": "Anguila 6PM",
+      "time_rd": "2026-12-23 18:00",
+      "decision": "🔥 JUGAR AGRESIVO",
       "topq": [
-        "19",
-        "97",
-        "77"
+        "62",
+        "61",
+        "31"
       ],
       "top12": [
-        "19",
-        "97",
-        "77",
-        "59",
-        "86",
-        "09",
-        "49",
+        "62",
+        "61",
+        "31",
+        "67",
+        "34",
+        "72",
+        "29",
+        "12",
+        "42",
+        "88",
         "03",
-        "96",
-        "74",
-        "41",
-        "07"
+        "27"
       ],
       "pales": [
-        "19-97",
-        "19-77",
-        "19-59"
+        "61-62",
+        "31-62",
+        "62-67"
       ],
       "ok_alert": false,
-      "best_signal": 0.005560001908918501,
-      "best_a11": 2
+      "best_signal": 0.018311921059780443,
+      "best_a11": 4
+    },
+    {
+      "lottery": "La Suerte",
+      "draw": "Quiniela La Suerte 6PM",
+      "time_rd": "2026-12-23 18:00",
+      "decision": "🔥 JUGAR AGRESIVO",
+      "topq": [
+        "26",
+        "38",
+        "46"
+      ],
+      "top12": [
+        "26",
+        "38",
+        "46",
+        "82",
+        "28",
+        "07",
+        "78",
+        "87",
+        "61",
+        "35",
+        "66",
+        "53"
+      ],
+      "pales": [
+        "26-38",
+        "26-46",
+        "26-82"
+      ],
+      "ok_alert": false,
+      "best_signal": 0.013127345763613671,
+      "best_a11": 3
     }
   ]
 }
