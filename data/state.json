@@ -2443,7 +2443,8 @@
     "2026-12-31|La Suerte|Quiniela La Suerte 6PM": "done",
     "2026-12-31|La Primera|Quiniela La Primera Noche": "done",
     "2026-12-31|Anguilla|Anguila 9PM": "done",
-    "2026-12-31|La Nacional|Loteria Nacional- Noche": "done"
+    "2026-12-31|La Nacional|Loteria Nacional- Noche": "done",
+    "2027-01-01|La Primera|Quiniela La Primera": "done"
   },
   "last_event_key": "2026-12-31|La Primera|Quiniela La Primera Noche",
   "sent_by_target_fp": {
