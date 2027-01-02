@@ -2446,9 +2446,13 @@
     "2026-12-31|La Nacional|Loteria Nacional- Noche": "done",
     "2027-01-01|La Primera|Quiniela La Primera": "done",
     "2027-01-01|La Nacional|Loteria Nacional- Gana Más": "done",
-    "2027-01-01|La Suerte|Quiniela La Suerte": "done"
+    "2027-01-01|La Suerte|Quiniela La Suerte": "done",
+    "2027-01-02|Anguilla|Anguila 10AM": "done",
+    "2027-01-01|La Primera|Quiniela La Primera Noche": "done",
+    "2027-01-01|La Nacional|Loteria Nacional- Noche": "done",
+    "2027-01-01|La Suerte|Quiniela La Suerte 6PM": "done"
   },
-  "last_event_key": "2026-12-31|La Primera|Quiniela La Primera Noche",
+  "last_event_key": "2027-01-02|Anguilla|Anguila 10AM",
   "sent_by_target_fp": {
     "2026-04-29 18:00|Anguilla|Anguila 6PM": "46aa2993e1c7b45b",
     "2026-04-29 18:00|La Suerte|Quiniela La Suerte 6PM": "81c8734d04c25180",
@@ -4313,21 +4317,22 @@
     "2026-12-31 18:00|La Suerte|Quiniela La Suerte 6PM": "600a3db17c746a33",
     "2026-12-31 19:00|La Primera|Quiniela La Primera Noche": "b27f8ffd05cb8b90",
     "2026-12-31 21:00|Anguilla|Anguila 9PM": "ba4a7002218fbce9",
-    "2026-12-31 21:00|La Nacional|Loteria Nacional- Noche": "df89cf8cd5e27efa"
+    "2026-12-31 21:00|La Nacional|Loteria Nacional- Noche": "df89cf8cd5e27efa",
+    "2027-01-02 12:00|La Primera|Quiniela La Primera": "8439e2c58fe858c5"
   },
   "last_wait_key": "2027-01-01|WAIT|2",
   "last_top12": [
-    "59",
-    "25",
-    "74",
-    "31",
-    "63",
-    "48",
-    "00",
-    "55",
-    "88",
-    "24",
-    "39",
-    "73"
+    "13",
+    "06",
+    "14",
+    "72",
+    "94",
+    "47",
+    "91",
+    "35",
+    "97",
+    "64",
+    "83",
+    "01"
   ]
 }
