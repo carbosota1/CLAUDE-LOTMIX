@@ -1,39 +1,72 @@
 {
-  "generated_at": "2027-01-02T13:18:20.822078-04:00",
-  "event_key": "2027-01-02|Anguilla|Anguila 1PM",
+  "generated_at": "2027-01-02T16:13:25.318488-04:00",
+  "event_key": "2027-01-02|La Nacional|Loteria Nacional- Gana Más",
   "date": "2027-01-02",
   "picks": [
     {
-      "lottery": "La Nacional",
-      "draw": "Loteria Nacional- Gana Más",
-      "time_rd": "2027-01-02 14:30",
-      "decision": "⚠️ JUGAR",
+      "lottery": "Anguilla",
+      "draw": "Anguila 6PM",
+      "time_rd": "2027-01-02 18:00",
+      "decision": "🔥 JUGAR AGRESIVO",
       "topq": [
-        "43",
-        "76",
-        "42"
+        "61",
+        "62",
+        "80"
       ],
       "top12": [
-        "43",
-        "76",
-        "42",
-        "02",
-        "63",
-        "31",
-        "40",
-        "75",
-        "16",
-        "64",
-        "14",
-        "07"
+        "61",
+        "62",
+        "80",
+        "24",
+        "98",
+        "67",
+        "26",
+        "46",
+        "39",
+        "03",
+        "13",
+        "42"
       ],
       "pales": [
-        "43-76",
-        "42-43",
-        "02-43"
+        "61-62",
+        "61-80",
+        "24-61"
       ],
       "ok_alert": true,
-      "best_signal": 0.011036597345637618,
+      "best_signal": 0.015849467266752508,
+      "best_a11": 4
+    },
+    {
+      "lottery": "La Suerte",
+      "draw": "Quiniela La Suerte 6PM",
+      "time_rd": "2027-01-02 18:00",
+      "decision": "🔥 JUGAR AGRESIVO",
+      "topq": [
+        "31",
+        "78",
+        "26"
+      ],
+      "top12": [
+        "31",
+        "78",
+        "26",
+        "91",
+        "92",
+        "21",
+        "65",
+        "14",
+        "35",
+        "51",
+        "13",
+        "39"
+      ],
+      "pales": [
+        "31-78",
+        "26-31",
+        "31-91"
+      ],
+      "ok_alert": false,
+      "best_signal": 0.01936967204781673,
       "best_a11": 3
     }
   ]
