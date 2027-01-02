@@ -1,40 +1,40 @@
 {
-  "generated_at": "2027-01-02T10:41:46.038641-04:00",
-  "event_key": "2027-01-02|Anguilla|Anguila 10AM",
+  "generated_at": "2027-01-02T12:42:53.520952-04:00",
+  "event_key": "2027-01-02|La Suerte|Quiniela La Suerte",
   "date": "2027-01-02",
   "picks": [
     {
-      "lottery": "La Primera",
-      "draw": "Quiniela La Primera",
-      "time_rd": "2027-01-02 12:00",
-      "decision": "⚠️ JUGAR",
+      "lottery": "Anguilla",
+      "draw": "Anguila 1PM",
+      "time_rd": "2027-01-02 13:00",
+      "decision": "🔥 JUGAR AGRESIVO",
       "topq": [
-        "13",
-        "06",
-        "14"
+        "49",
+        "40",
+        "63"
       ],
       "top12": [
-        "13",
-        "06",
-        "14",
-        "72",
-        "94",
-        "47",
-        "91",
-        "35",
-        "97",
-        "64",
-        "83",
-        "01"
+        "49",
+        "40",
+        "63",
+        "98",
+        "85",
+        "04",
+        "77",
+        "92",
+        "57",
+        "09",
+        "21",
+        "13"
       ],
       "pales": [
-        "06-13",
-        "13-14",
-        "13-72"
+        "40-49",
+        "49-63",
+        "49-98"
       ],
       "ok_alert": false,
-      "best_signal": 0.021697617021789493,
-      "best_a11": 2
+      "best_signal": 0.024162398424725087,
+      "best_a11": 3
     }
   ]
 }
