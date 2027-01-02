@@ -2452,9 +2452,10 @@
     "2027-01-01|La Nacional|Loteria Nacional- Noche": "done",
     "2027-01-01|La Suerte|Quiniela La Suerte 6PM": "done",
     "2027-01-02|La Primera|Quiniela La Primera": "done",
-    "2027-01-02|La Suerte|Quiniela La Suerte": "done"
+    "2027-01-02|La Suerte|Quiniela La Suerte": "done",
+    "2027-01-02|Anguilla|Anguila 1PM": "done"
   },
-  "last_event_key": "2027-01-02|La Suerte|Quiniela La Suerte",
+  "last_event_key": "2027-01-02|Anguilla|Anguila 1PM",
   "sent_by_target_fp": {
     "2026-04-29 18:00|Anguilla|Anguila 6PM": "46aa2993e1c7b45b",
     "2026-04-29 18:00|La Suerte|Quiniela La Suerte 6PM": "81c8734d04c25180",
@@ -4321,21 +4322,22 @@
     "2026-12-31 21:00|Anguilla|Anguila 9PM": "ba4a7002218fbce9",
     "2026-12-31 21:00|La Nacional|Loteria Nacional- Noche": "df89cf8cd5e27efa",
     "2027-01-02 12:00|La Primera|Quiniela La Primera": "8439e2c58fe858c5",
-    "2027-01-02 13:00|Anguilla|Anguila 1PM": "0f877f33e56f02d4"
+    "2027-01-02 13:00|Anguilla|Anguila 1PM": "0f877f33e56f02d4",
+    "2027-01-02 14:30|La Nacional|Loteria Nacional- Gana Más": "50d3a57cd9b2264a"
   },
   "last_wait_key": "2027-01-01|WAIT|2",
   "last_top12": [
-    "49",
-    "40",
+    "43",
+    "76",
+    "42",
+    "02",
     "63",
-    "98",
-    "85",
-    "04",
-    "77",
-    "92",
-    "57",
-    "09",
-    "21",
-    "13"
+    "31",
+    "40",
+    "75",
+    "16",
+    "64",
+    "14",
+    "07"
   ]
 }
